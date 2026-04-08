@@ -21,7 +21,7 @@ Metadata will be stored in a structured .csv or .tsv file, with one sample per r
 
 3. Overall Workflow
 The project will follow a standard RNA-seq pipeline:
-1.	Quality control 
+1. Quality control 
 2.	Read preprocessing 
 3.	Alignment to reference genome 
 4.	Read counting 
