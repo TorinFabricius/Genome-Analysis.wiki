@@ -21,22 +21,22 @@ Metadata will be stored in a structured .csv or .tsv file, with one sample per r
 
 3. Overall Workflow
 The project will follow a standard RNA-seq pipeline:
- Step 1. Quality control 
- Step 2. Read preprocessing 
- Step 3. Alignment to reference genome 
- Step 4. Read counting 
- Step 5. Differential expression analysis 
- Step 6. Functional analysis 
-This workflow follows the recommended structure of connecting input/output data across steps.
+*  Step 1. Quality control 
+*  Step 2. Read preprocessing 
+*  Step 3. Alignment to reference genome 
+*  Step 4. Read counting 
+*  Step 5. Differential expression analysis 
+*  Step 6. Functional analysis 
 
 4. Software and Tools
 The following tools will be used:
-•	FastQC – quality control 
-•	Trimmomatic / fastp – preprocessing 
-•	HISAT2 or STAR – read alignment 
-•	featureCounts / StringTie – read counting 
-•	DESeq2 (R) – differential expression 
-•	R – visualization and analysis 
+* FastQC – quality control 
+* Trimmomatic / fastp – preprocessing 
+* HISAT2 or STAR – read alignment 
+* featureCounts / StringTie – read counting 
+* DESeq2 (R) – differential expression 
+* R – visualization and analysis 
+
 All analyses will be run on UPPMAX, using modules and batch jobs when necessary.
 
 5. Description of Each Step
