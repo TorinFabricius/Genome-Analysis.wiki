@@ -62,6 +62,25 @@ project/
 Large files will be stored on UPPMAX, while scripts and documentation will be tracked via GitHub.
 
 ## Time Plan and Checkpoints
+
+## Project Workflow with Timeline and Running Time
+
+| Date | Step | Analysis | Software | Estimated Runtime | Notes |
+|------|------|----------|----------|------------------|-------|
+| 10/4 | 1 | Project Planning | - | - | Define workflow and data |
+| 15/4 | 2 | Genome Assembly | Flye / Canu | ~18–48 h | Longest step, run as batch job |
+| 16/4 | 3 | Assembly (continued) | Flye / Canu | Continued | Monitor job |
+| 21/4 | 4 | Genome Polishing | Pilon / DeepVariant | ~13–24 h | Requires mapped reads |
+| 24/4 | 5 | Genome Masking | RepeatMasker / RepeatModeler | ~8 h | Identify repeats |
+| 28/4 | 6 | Annotation | BRAKER3 | ~24h mapping + ~8h annotation | Very time-consuming |
+| 05/5 | 7 | Functional Annotation | eggNOG-mapper | ~18 h | Functional classification |
+| 08/5 | 8 | RNA Preprocessing | Trimmomatic | ~1 h per file | Depends on number of samples |
+| 11/5 | 9 | RNA Mapping | HISAT2 / STAR | ~20–30 min | Fast step |
+| 13/5 | 10 | Read Counting | featureCounts | ~12 h | Important step |
+| 19/5 | 11 | Differential Expression | DESeq2 | Few minutes | Done in R |
+| 19/5 | 12 | GO Analysis | rrvgo | Few minutes | Interpretation step |
+| 22/5 | 13 | Documentation | GitHub Wiki | - | Finalize project |
+
 The project will follow these checkpoints:
 •	Before lab session 1: Project plan completed 
 •	Early stage: Quality control and preprocessing 
@@ -90,5 +109,8 @@ The project will be documented using GitHub, including:
 •	Description of each analysis step 
 •	Results and interpretations 
 This ensures reproducibility and follows course requirements. 
+
+
+
 
 
