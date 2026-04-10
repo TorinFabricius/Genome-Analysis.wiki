@@ -97,3 +97,62 @@ All analyses will be run on **UPPMAX**, using modules and batch jobs when necess
 ## 7. Project Organisation
 
 The project directory will be structured as follows:
+
+
+Large data files will be stored on UPPMAX, while scripts and documentation will be tracked using GitHub.
+
+---
+
+## 8. Time Plan and Checkpoints
+
+### Project Workflow with Timeline and Running Time
+
+| Date | Step | Analysis | Software | Estimated Runtime | Notes |
+|------|------|----------|----------|------------------|-------|
+| 10/4 | 1 | Project Planning | - | - | Define workflow and data |
+| 08/5 | 2 | Quality Control | FastQC | ~10 min | Check read quality |
+| 08/5 | 3 | RNA Preprocessing | Trimmomatic | ~1 h per file | Clean reads |
+| 11/5 | 4 | RNA Mapping | HISAT2 / STAR | ~20–30 min | Map reads to genome |
+| 13/5 | 5 | Read Counting | featureCounts | ~12 h | Generate count matrix |
+| 19/5 | 6 | Differential Expression | DESeq2 | Few minutes | Identify DE genes |
+| 19/5 | 7 | Functional Analysis | R (GO analysis) | Few minutes | Interpretation |
+| 22/5 | 8 | Documentation | GitHub Wiki | - | Finalize project |
+
+### Checkpoints
+- Before first lab session: Project plan completed  
+- Early stage: Quality control and preprocessing  
+- Mid stage: Alignment and read counting  
+- Final stage: Differential expression and interpretation  
+
+Time-consuming steps (e.g. read counting) will be run as batch jobs on UPPMAX.
+
+---
+
+## 9. Expected Results
+
+It is expected that:
+- Heat stress will lead to upregulation of stress-related genes (e.g. heat shock proteins)  
+- Genes involved in photosynthesis and growth will be downregulated  
+- Functional analysis will reveal enrichment of stress-response pathways  
+
+---
+
+## 10. Potential Challenges
+
+Potential challenges include:
+- Handling large RNA-seq datasets on UPPMAX  
+- Correctly interpreting differential expression results  
+- Understanding software parameters and outputs  
+
+These will be addressed using software documentation, course materials, and support from teachers and peers.
+
+---
+
+## 11. Reproducibility and Documentation
+
+The project will be documented using GitHub, including:
+- All scripts and commands  
+- Descriptions of each analysis step  
+- Results and interpretations  
+
+This ensures reproducibility and follows course requirements.
