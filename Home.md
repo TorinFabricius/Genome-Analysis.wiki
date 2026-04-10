@@ -40,18 +40,12 @@ The following tools will be used:
 All analyses will be run on UPPMAX, using modules and batch jobs when necessary.
 
 5. Description of Each Step
-Step 1: Quality Control
-Raw FASTQ files will be checked using FastQC to evaluate read quality.
-Step 2: Preprocessing
-Reads will be trimmed to remove adapters and low-quality bases.
-Step 3: Alignment
-Reads will be mapped to the reference genome of N. japonicum.
-Step 4: Read Counting
-The number of reads mapped to each gene will be quantified.
-Step 5: Differential Expression Analysis
-Gene expression between control and heat-treated samples will be compared using DESeq2.
-Step 6: Functional Analysis
-Gene Ontology (GO) analysis will be used to interpret biological functions of differentially expressed genes.
+* Step 1 Quality Control: Raw FASTQ files will be checked using FastQC to evaluate read quality.
+* Step 2 Preprocessing: Reads will be trimmed to remove adapters and low-quality bases.
+* Step 3 Alignment: Reads will be mapped to the reference genome of N. japonicum.
+* Step 4 Read Counting: The number of reads mapped to each gene will be quantified.
+* Step 5 Differential Expression Analysis: Gene expression between control and heat-treated samples will be compared using DESeq2.
+* Step 6 Functional Analysis: Gene Ontology (GO) analysis will be used to interpret biological functions of differentially expressed genes.
 
 6. Project Organisation
 The project directory will be structured according to recommended practices:
