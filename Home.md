@@ -97,7 +97,20 @@ All analyses will be run on **UPPMAX**, using modules and batch jobs when necess
 ## 7. Project Organisation
 
 The project directory will be structured as follows:
-
+```
+project/
+├── data/
+│   ├── raw_data/
+│   ├── trimmed_data/
+│   └── metadata/
+├── analyses/
+│   ├── 01_preprocessing/
+│   ├── 02_alignment/
+│   ├── 03_counting/
+│   └── 04_expression/
+├── code/
+└── results/
+```
 
 Large data files will be stored on UPPMAX, while scripts and documentation will be tracked using GitHub.
 
