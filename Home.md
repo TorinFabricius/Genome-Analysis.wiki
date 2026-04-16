@@ -15,7 +15,7 @@ The main research question is:
 
 ---
 
-## 3. Data and Metadata
+## 3. Data and Metadata (chromosome 3)
 
 The project will use sequencing data obtained from public databases (NCBI SRA), as described in the original study.
 
