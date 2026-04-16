@@ -15,13 +15,15 @@ The main research question is:
 
 ---
 
-## 3. Data and Metadata (chromosome 3)
+## 3. Data and Metadata
 
-The project will use sequencing data obtained from public databases (NCBI SRA), as described in the original study.
+The project will use sequencing data obtained from public databases (NCBI SRA), as described in the original study (Zhou et al., 2023).
+
+For computational feasibility, this project will focus on **chromosome 3 (chr3)** of the Niphotrichum japonicum genome rather than the full genome.
 
 ### Data types:
-- Long-read sequencing data (Nanopore) for genome assembly  
-- Short-read sequencing data (Illumina) for polishing  
+- Long-read sequencing data (Nanopore) from chromosome 3 for genome assembly  
+- Short-read sequencing data (Illumina) from chromosome 3 for polishing  
 - RNA-seq data (Illumina) for gene expression analysis  
 
 ### Metadata will include:
