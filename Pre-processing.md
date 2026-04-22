@@ -11,3 +11,9 @@ Overall, the results confirm that:
 - Nanopore reads are suitable for genome assembly despite lower quality  
 
 The next step in the pipeline is trimming of the Illumina reads using Trimmomatic.
+
+## Trimming and Quality Control
+
+After trimming the Illumina reads using Trimmomatic, FastQC was performed again.
+
+The results showed improved overall quality and reduced adapter content, confirming that trimming was successful. The paired reads were used for downstream analysis.
