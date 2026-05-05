@@ -1,0 +1,1 @@
+Read counting was performed using featureCounts, assigning reads to genes based on the BRAKER3 annotation. The counts represent the number of reads mapped to each gene.
