@@ -2,6 +2,4 @@ RNA-seq reads were obtained from the transcriptomic dataset, and a subset consis
 
 Each sample consisted of paired-end reads (R1 and R2 files). Quality control was performed using FastQC, which showed overall high read quality, and no additional trimming was required.
 
-The reads were aligned to the masked genome assembly using HISAT2. The resulting alignments were converted to BAM format, sorted, and indexed using SAMtools.
-
-The overall alignment rate was 5.74%, which is relatively low but expected, as the reference genome represents only a subset (chromosome 3) rather than the complete genome.
+RNA-seq reads from three control and three heat-treated samples were mapped separately to the masked genome assembly using HISAT2. Each paired-end sample generated one sorted and indexed BAM file. The overall alignment rates ranged from 4.77% to 6.18%, which is low but expected because the reference assembly represents only a reduced chromosome 3 subset rather than the full genome.
