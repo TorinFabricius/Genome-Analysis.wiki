@@ -1,3 +1,5 @@
+## Structural annotation
+
 Structural annotation was performed using BRAKER3, which combines RNA-seq evidence with ab initio gene prediction.
 
 The masked genome assembly was used as input together with RNA-seq alignments in BAM format. RNA-seq data provided evidence of expressed regions and exon-intron boundaries, improving gene prediction accuracy.
