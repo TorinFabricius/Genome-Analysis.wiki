@@ -7,3 +7,11 @@ BRAKER3 integrates GeneMark-ET for training and AUGUSTUS for gene prediction. Th
 The resulting annotation file (GTF format) contains predicted gene models, including gene structures and exon-intron organization.
 
 A total of 1417 genes and 1775 transcripts were predicted. The higher number of transcripts reflects alternative splicing, where a single gene can give rise to multiple transcript isoforms.
+
+## Functional annotation
+
+Functional annotation was performed using eggNOG-mapper based on the protein sequences predicted by BRAKER3.
+
+A total of 1114 predicted proteins received functional annotations, including putative protein functions, Gene Ontology (GO) terms, KEGG pathway information, and conserved protein domains.
+
+The annotations provide biological context for the predicted genes and enable interpretation of the differential expression results. Several annotated genes were associated with stress response, regulation, and protein modification processes, which may be relevant for the heat stress response.
