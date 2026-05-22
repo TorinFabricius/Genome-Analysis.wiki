@@ -17,3 +17,11 @@ Functional annotation was performed using eggNOG-mapper based on the protein seq
 A total of 1114 predicted proteins received functional annotations, including putative protein functions, Gene Ontology (GO) terms, KEGG pathway information, and conserved protein domains.
 
 The annotations provide biological context for the predicted genes and enable interpretation of the differential expression results. Several annotated genes were associated with stress response, regulation, and protein modification processes, which may be relevant for the heat stress response.
+
+Examples of annotated genes include:
+
+- HSP70 family proteins, which function as molecular chaperones during heat stress.
+- CDC48 family proteins involved in protein quality control and stress responses.
+- MYB transcription factors involved in transcriptional regulation.
+
+These annotations support the hypothesis that heat treatment activates cellular stress response pathways.
