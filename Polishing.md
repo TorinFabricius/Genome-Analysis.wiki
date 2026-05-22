@@ -9,3 +9,12 @@ The QUAST analysis after polishing showed only minor changes in assembly statist
 The BUSCO analysis showed a small improvement in completeness, from 5.6% to 5.8%. This suggests that polishing corrected some base-level errors and slightly improved gene recovery.
 
 Overall, polishing improved sequence accuracy but did not significantly change assembly contiguity, which is expected for this type of analysis.
+
+| Metric | Before polishing | After polishing |
+|----------|----------:|----------:|
+| Number of contigs | 15 | 15 |
+| Largest contig (bp) | 5,054,216 | 5,065,236 |
+| Total length (bp) | 9,623,218 | 9,643,012 |
+| N50 (bp) | 5,054,216 | 5,065,236 |
+| L50 | 1 | 1 |
+| GC (%) | 41.72 | 41.56 |
