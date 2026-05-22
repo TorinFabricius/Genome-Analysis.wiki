@@ -15,3 +15,7 @@ Out of 1089 expressed genes, 332 were identified as significantly differentially
 These results indicate that heat stress caused substantial changes in gene expression.
 
 One of the most strongly upregulated genes was annotated as a Heat Shock Protein 70 (HSP70), a protein family commonly associated with protection against heat-induced protein damage.
+
+<img width="1000" height="500" alt="volcano_plot_clear" src="https://github.com/user-attachments/assets/fb33fffd-9ee1-46ab-830e-9824f1b9d2ef" />
+
+
