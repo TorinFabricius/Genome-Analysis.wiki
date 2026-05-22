@@ -4,6 +4,8 @@ RepeatModeler was used to generate a custom repeat library for the genome assemb
 
 The resulting masked genome (`pilon_polished.fasta.masked`) will be used for downstream annotation.
 
-total length:    9643012 bp
-bases masked:    1688077 bp 
-percentage masked: 17.51 %
+Total length:    9643012 bp
+
+Bases masked:    1688077 bp 
+
+Percentage masked: 17.51 %
