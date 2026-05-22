@@ -168,10 +168,18 @@ project/
 │   └── metadata/
 ├── analyses/
 │   ├── 01_preprocessing/
+│   ├── 01_preprocessing_trimmed/
 │   ├── 02_assembly/
+│   ├── 02_assembly_2/
+│   ├── 02_busco/
+│   ├── 02_quast/
 │   ├── 03_polishing/
-│   ├── 04_annotation/
-│   └── 05_rna_analysis/
+│   ├── 03_busco/
+│   ├── 03_quast/
+│   ├── 04_masking/
+│   ├── 05_annotation/
+│   ├── 06_rna_analysis/
+│   └── 07_functional_annotation/
 ├── code/
 └── results/
 ```
