@@ -1,11 +1,5 @@
 ## Genome Masking
 
-RepeatModeler was used to generate a custom repeat library for the genome assembly. This library was then used by RepeatMasker to identify and mask repetitive elements in the polished genome.
+RepeatModeler was used to generate a custom repeat library for the genome assembly. This library was then used by RepeatMasker to identify and soft-mask repetitive elements in the polished genome.
 
-The resulting masked genome (`pilon_polished.fasta.masked`) will be used for downstream annotation.
-
-Total length:    9643012 bp
-
-Bases masked:    1688077 bp 
-
-Percentage masked: 17.51 %
+RepeatMasker masked 168807 bp out of 9643012 bp, corresponding to 17.51% of the assembly. The resulting masked genome (`pilon_polished.fasta.masked`) was used for downstream structural annotation with BRAKER3.
