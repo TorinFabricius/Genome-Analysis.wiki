@@ -17,4 +17,3 @@ Overall, polishing improved sequence accuracy but did not significantly change a
 | Total length (bp) | 9,623,218 | 9,643,012 |
 | N50 (bp) | 5,054,216 | 5,065,236 |
 | L50 | 1 | 1 |
-| GC (%) | 41.72 | 41.56 |
