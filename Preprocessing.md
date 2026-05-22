@@ -17,3 +17,7 @@ The next step in the pipeline is trimming of the Illumina reads using Trimmomati
 After trimming the Illumina reads using Trimmomatic, FastQC was performed again.
 
 The results showed improved overall quality and reduced adapter content, confirming that trimming was successful. The paired reads were used for downstream analysis.
+
+## FastQC before and after trimming on R1 illumina
+<img width="600" height="400" alt="R1_fastqc_before_trimming" src="https://github.com/user-attachments/assets/5defcf3c-4ac0-4449-953a-94c230e0bc43" />
+<img width="600" height="400" alt="R1_fastqc_after_trimming" src="https://github.com/user-attachments/assets/92ee15b5-d6e7-4bf4-8662-fded5a048367" />
