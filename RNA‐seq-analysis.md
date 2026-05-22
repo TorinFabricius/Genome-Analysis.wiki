@@ -12,6 +12,6 @@ Differential expression analysis was performed using DESeq2 based on the gene co
 
 Out of 1089 expressed genes, 332 were identified as significantly differentially expressed between control and heat-treated samples (adjusted p-value < 0.05). Among these, 131 genes were upregulated and 168 genes were downregulated in response to heat treatment.
 
-One of the most strongly upregulated genes was annotated as a Heat Shock Protein 70 (HSP70), a protein family commonly associated with protection against heat-induced protein damage.
-
 These results indicate that heat stress caused substantial changes in gene expression.
+
+One of the most strongly upregulated genes was annotated as a Heat Shock Protein 70 (HSP70), a protein family commonly associated with protection against heat-induced protein damage.
